@@ -1,0 +1,53 @@
+    .navitems a {
+        position: relative;
+        width: fit-content;
+        /* transition-duration: 2s; */
+        transition: 0.5s ease;
+    }
+
+    .navitems a:hover {
+        transform: scale(1.01);
+        font-weight: 700;
+    }
+
+    .navitems a:hover::after {
+        content: "";
+        position: absolute;
+        /* background: linear-gradient(to right, #6F42C1, #F8F5FC); */
+        background-color: white;
+        bottom: -20%;
+        left: 0%;
+        width: 0%;
+        height: 2.8px;
+        animation-name: text;
+        animation-duration: 1.2s;
+        animation-iteration-count: 1;
+    }
+
+    @keyframes text {
+        0% {
+            width: 0%;
+            left: 0%;
+        }
+
+        50% {
+            width: 100%;
+            left: 0;
+
+        }
+
+        100% {
+            left: 100%;
+            width: 0%;
+        }
+    }
+
+    .navaddress p:hover {
+        color: var(--color-main);
+    }
+
+    .navbutton:hover {
+        border: 5px solid white;
+        font-weight: 580;
+        transform: scale(1.01);
+    }
